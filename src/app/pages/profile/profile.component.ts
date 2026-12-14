@@ -17,6 +17,6 @@ export class ProfileComponent {
     'Desenvolvedor Full Stack',
     'Angular · NestJS · PostgreSQL',
     'Interfaces com foco em UX',
-    'IA no fluxo de engenharia · RocketDev',
+    'IA no fluxo de engenharia',
   ];
 }

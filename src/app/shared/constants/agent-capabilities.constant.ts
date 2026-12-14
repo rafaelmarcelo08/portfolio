@@ -16,7 +16,7 @@ export const AGENT_CAPABILITIES: AgentCapability[] = [
     icon: faRocket,
     title: 'Engenharia com IA',
     summary:
-      'Acelera o ciclo no Cursor com um método próprio: contexto certo, código no padrão do time e entrega com evidência.',
+      'Acelera o ciclo com contexto certo, código no padrão do time e entrega com evidência.',
   },
   {
     icon: faCode,

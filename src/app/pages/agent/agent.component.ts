@@ -14,7 +14,7 @@ export class AgentComponent {
   public readonly capabilities: AgentCapability[] = AGENT_CAPABILITIES;
 
   public readonly highlights = [
-    { value: 'Cursor', label: 'Ambiente de trabalho' },
+    { value: 'IA no fluxo', label: 'Do pedido ao código' },
     { value: 'Angular · Nest', label: 'Stack do dia a dia' },
     { value: 'Canais reais', label: 'WhatsApp, e-mail, chat, banco' },
   ];
