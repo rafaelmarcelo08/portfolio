@@ -63,6 +63,19 @@
   font-weight: 600;
 }
 
+.typed ::ng-deep .typed-cursor {
+  display: inline-block;
+  width: 0.45em;
+  height: 0.45em;
+  margin-left: 0.3em;
+  border-radius: 50%;
+  background: var(--line);
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  vertical-align: 0.12em;
+}
+
 .lead {
   margin: 12px auto 0;
   color: var(--muted);

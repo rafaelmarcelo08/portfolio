@@ -20,6 +20,6 @@ export class AboutMeComponent {
   public readonly facts = [
     { icon: faLocationDot, label: 'Goiânia, GO' },
     { icon: faGraduationCap, label: 'ADS · PUC Goiás' },
-    { icon: faRocket, label: 'Full Stack' },
+    { icon: faRocket, label: 'PJ · RocketDev' },
   ];
 }
