@@ -1,6 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 import * as moment from 'moment';
-import { faCodeCommit } from '@fortawesome/free-solid-svg-icons';
+import {
+  faBriefcase,
+  faClock,
+  faCodeCommit,
+} from '@fortawesome/free-solid-svg-icons';
 import { trigger, transition, style, animate } from '@angular/animations';
 
 import { JOBS } from 'src/app/shared/constants/jobs.constant';
@@ -22,6 +26,8 @@ import { JobInterface } from './interface/job.interface';
 export class ExperienceComponent implements OnInit {
   public jobs = JOBS;
   public faCodeCommit = faCodeCommit;
+  public faBriefcase = faBriefcase;
+  public faClock = faClock;
 
   public selectedJob: JobInterface = this.jobs[0];
 

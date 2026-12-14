@@ -1,29 +1,36 @@
-<div class="about-me-container" data-aos="fade-down-right">
-  <h2>Sobre mim</h2>
-  <div class="separator"></div>
-  <p>
-    Olá, meu nome é <strong>Rafael Marcelo Borges Nunes</strong>. Moro em
-    <strong>Goiânia, Goiás</strong>, e sou formado em
-    <strong>Análise e Desenvolvimento de Sistemas</strong> pela
-    <strong>Pontifícia Universidade Católica de Goiás</strong>. Sou um
-    <strong>Desenvolvedor Full Stack</strong> com mais de três anos de
-    experiência em tecnologias como
-    <strong>Java, Spring Boot, Angular, Tailwind CSS, PostgreSQL</strong> e
-    <strong>NestJS</strong>. Apaixonado por tecnologia, busco constantemente
-    expandir meus conhecimentos, incluindo o aprendizado de
-    <strong>Inglês</strong>, e superar desafios em cada projeto.
-  </p>
+<section class="section-shell">
+  <header class="section-head">
+    <span class="kicker">
+      <fa-icon [icon]="faUserAstronaut"></fa-icon>
+      01 — Sobre
+    </span>
+    <h2>Quem constrói por trás do código</h2>
+  </header>
 
-  <p>
-    Valorizo soluções intuitivas e escaláveis, sempre focando na experiência do
-    usuário e na qualidade dos resultados. Nos momentos livres, gosto de estudar
-    ciência e astronomia, explorar novas ferramentas e desenvolver projetos
-    pessoais que aprimorem minhas habilidades profissionais e criativas.
-  </p>
+  <div class="about-grid">
+    <article class="glass story">
+      <p>
+        Olá, meu nome é <strong>Rafael Marcelo Borges Nunes</strong>. Moro em
+        <strong>Goiânia, Goiás</strong>, e sou formado em
+        <strong>Análise e Desenvolvimento de Sistemas</strong> pela
+        <strong>PUC Goiás</strong>. Trabalho como
+        <strong>desenvolvedor full stack</strong> com Java, Spring Boot, Angular,
+        Tailwind, PostgreSQL e NestJS.
+      </p>
+      <p>
+        Busco interfaces claras, sistemas que aguentam crescimento e um
+        aprendizado contínuo — inclusive de inglês. Nos intervalos, ciência,
+        astronomia e projetos pessoais. Integro IA ao dia a dia com o
+        <strong>RocketDev</strong>: engenharia no Cursor, no padrão do time e
+        com entrega comprovada.
+      </p>
+    </article>
 
-  <!-- <div class="button-container">
-    <button class="btn-diploma">
-      <fa-icon [icon]="faCertificate"></fa-icon> Meu Diploma
-    </button>
-  </div> -->
-</div>
+    <aside class="facts">
+      <div class="glass fact" *ngFor="let fact of facts">
+        <fa-icon [icon]="fact.icon"></fa-icon>
+        <span>{{ fact.label }}</span>
+      </div>
+    </aside>
+  </div>
+</section>

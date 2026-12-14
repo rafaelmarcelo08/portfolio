@@ -1,58 +1,39 @@
-/* Estilo do footer */
 .footer-container {
-  background-color: #1a1a2e;
-  color: #ffffff;
-  font-size: 0.9em;
-  text-align: center;
-  padding: 15px 20px;
   position: relative;
-  bottom: 0;
-  width: 100%;
+  z-index: 2;
+  background: rgba(26, 26, 46, 0.9);
+  color: white;
+  padding: 28px 24px;
+  border-top: 1px solid var(--line-dim);
 }
 
 .dev {
-  color: #7f2cf1;
+  color: var(--accent);
 }
 
 a,
 fa-icon {
-  color: #50fa7b;
+  color: var(--line);
   text-decoration: none;
-}
-.footer-top-line {
-  height: 4px;
-  background: linear-gradient(to right, #50fa7b, transparent);
-  border-radius: 2px;
-  margin-bottom: 10px;
 }
 
 .footer-content {
+  width: min(1120px, 100%);
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-}
-
-.footer-left p {
-  margin: 0;
-}
-
-.footer-right {
-  display: flex;
-  gap: 5px;
-  align-items: center;
+  font-size: 0.9rem;
 }
 
 .footer-right strong {
-  color: #50fa7b;
+  color: var(--line);
 }
 
-/* Responsividade */
 @media (min-width: 640px) {
   .footer-content {
     flex-direction: row;
-    justify-content: space-between;
-    padding: 0 20px;
   }
 }

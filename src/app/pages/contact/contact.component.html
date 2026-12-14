@@ -1,18 +1,24 @@
-<div class="contact-container" data-aos="flip-right">
-  <h2>Fale Comigo</h2>
-  <div class="separator"></div>
-  <p>
-    Precisa entrar em contato? Escolha um dos canais abaixo para me encontrar!
-  </p>
+<section class="section-shell">
+  <header class="section-head">
+    <span class="kicker">
+      <fa-icon [icon]="faPaperPlane"></fa-icon>
+      05 — Contato
+    </span>
+    <h2>Vamos conversar</h2>
+    <p>Escolha o canal. Respondo com o mesmo cuidado que coloco no código.</p>
+  </header>
 
   <div class="button-container">
     <button
       *ngFor="let contact of contacts"
-      class="btn-contact"
+      class="btn-contact glass"
+      type="button"
       (click)="openLink(contact.link)"
     >
-      <fa-icon [icon]="contact.icon" class="contact-icon"></fa-icon>
-      <span> {{ contact.name }}</span>
+      <span class="icon-wrap">
+        <fa-icon [icon]="contact.icon"></fa-icon>
+      </span>
+      <span>{{ contact.name }}</span>
     </button>
   </div>
-</div>
+</section>

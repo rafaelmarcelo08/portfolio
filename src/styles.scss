@@ -1,49 +1,109 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg: #1e1e2f;
+  --bg-deep: #1a1a2e;
+  --bg-card: rgba(42, 42, 60, 0.55);
+  --line: #50fa7b;
+  --line-dim: rgba(80, 250, 123, 0.35);
+  --accent: #7f2cf1;
+  --text: #f8f8f2;
+  --muted: rgba(248, 248, 242, 0.72);
+  --sy: 0;
+  --mx: 0;
+  --my: 0;
+  scrollbar-color: #50fa7b #1e1e2f;
+  scrollbar-width: thin;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Open Sans", sans-serif;
 }
 
 html,
 body {
   height: 100%;
-  background-color: #1e1e2f;
+  background-color: var(--bg);
   scroll-behavior: smooth;
+  color: var(--text);
 }
 
-/* Aplica cores no scroll */
-:root {
-  scrollbar-color: #50fa7b #1e1e2f; /* Cor do thumb e do track */
-  scrollbar-width: initial; /* Largura do scroll (thin, auto ou none) */
-}
-
-/* Para navegadores compatíveis */
 body {
-  overflow-y: scroll; /* Garante que o scrollbar apareça */
+  overflow-x: hidden;
+  overflow-y: scroll;
+  font-family: "Source Sans 3", sans-serif;
 }
 
-/* Estilizando o track (fundo do scroll) */
+h1,
+h2,
+h3,
+h4,
+.logo,
+.kicker {
+  font-family: "Outfit", sans-serif;
+}
+
 ::-webkit-scrollbar {
-  width: 12px; /* Largura do scrollbar */
-  height: 12px; /* Altura para o scroll horizontal */
+  width: 10px;
 }
 
-/* Fundo do scroll */
 ::-webkit-scrollbar-track {
-  background: #1e1e2f; /* Cor do fundo */
-  border-radius: 10px;
+  background: var(--bg);
 }
 
-/* Thumb (o bloco que se move no scroll) */
 ::-webkit-scrollbar-thumb {
-  background: #50fa7b; /* Cor do thumb */
+  background: var(--line);
   border-radius: 10px;
-  border: 3px solid #1e1e2f; /* Espessura da borda para dar contraste */
+  border: 2px solid var(--bg);
 }
 
-/* Thumb ao passar o mouse */
-::-webkit-scrollbar-thumb:hover {
-  background: #50fa7b; /* Cor ao passar o mouse */
+.section-shell {
+  position: relative;
+  z-index: 2;
+  width: min(1120px, calc(100% - 28px));
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+@media (min-width: 768px) {
+  .section-shell {
+    width: min(1120px, calc(100% - 40px));
+    padding: 72px 0;
+  }
+}
+
+.section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--line);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.section-head h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+}
+
+.section-head p {
+  color: var(--muted);
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+.glass {
+  background: var(--bg-card);
+  border: 1px solid var(--line-dim);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
 }

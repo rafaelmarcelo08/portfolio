@@ -1,23 +1,36 @@
-<header [class.sticky]="isSticky">
+<header [class.sticky]="isSticky || menuOpen">
   <span class="logo">
     <fa-icon [icon]="faCode"></fa-icon>
-    <a routerLink="/">Rocket<span class="dev">Dev</span></a>
-    <fa-icon [icon]="faCode"></fa-icon>
+    <a href="#profile" (click)="closeMenu()">Rocket<span class="dev">Dev</span></a>
   </span>
-  <button class="menu-toggle" (click)="toggleMenu()">
-    <fa-icon [icon]="faBars"></fa-icon>
+  <button
+    class="menu-toggle"
+    type="button"
+    (click)="toggleMenu()"
+    [attr.aria-expanded]="menuOpen"
+    aria-label="Abrir menu"
+  >
+    <fa-icon [icon]="menuOpen ? faTimes : faBars"></fa-icon>
   </button>
-  <nav [class.open]="menuOpen">
-    <!-- Botão de fechar (X) -->
-    <button class="menu-close" (click)="toggleMenu()">
-      <fa-icon [icon]="faTimes"></fa-icon>
-    </button>
+  <nav class="nav-desktop" aria-label="Seções">
     <ul>
-      <li><a href="#profile">Perfil</a></li>
-      <li><a href="#about-me">Sobre mim</a></li>
-      <li><a href="#skill">Habilidades</a></li>
-      <li><a href="#experience">Experiência</a></li>
-      <li><a href="#contact">Contatos</a></li>
+      <li *ngFor="let link of links">
+        <a [href]="link.href">
+          <fa-icon [icon]="link.icon"></fa-icon>
+          <span>{{ link.label }}</span>
+        </a>
+      </li>
     </ul>
   </nav>
 </header>
+
+<nav class="nav-mobile" *ngIf="menuOpen" aria-label="Menu">
+  <ul>
+    <li *ngFor="let link of links">
+      <a [href]="link.href" (click)="closeMenu()">
+        <fa-icon [icon]="link.icon"></fa-icon>
+        <span>{{ link.label }}</span>
+      </a>
+    </li>
+  </ul>
+</nav>

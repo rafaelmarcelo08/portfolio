@@ -1,0 +1,36 @@
+<section class="section-shell">
+  <header class="section-head">
+    <span class="kicker">
+      <fa-icon [icon]="faRobot"></fa-icon>
+      04 — Assistente
+    </span>
+    <h2>IA no fluxo de engenharia</h2>
+    <p>
+      O RocketDev é o método com o qual eu desenvolvo: código no padrão do
+      projeto, integrações reais e entrega só com evidência.
+    </p>
+  </header>
+
+  <div class="highlights">
+    <article class="glass highlight" *ngFor="let item of highlights">
+      <strong>{{ item.value }}</strong>
+      <span>{{ item.label }}</span>
+    </article>
+  </div>
+
+  <div class="capability-grid">
+    <article
+      class="capability-card glass"
+      *ngFor="let capability of capabilities; let i = index"
+    >
+      <div class="card-top">
+        <span class="icon-wrap">
+          <fa-icon [icon]="capability.icon"></fa-icon>
+        </span>
+        <span class="index">{{ i + 1 | number : '2.0-0' }}</span>
+      </div>
+      <h4>{{ capability.title }}</h4>
+      <p>{{ capability.summary }}</p>
+    </article>
+  </div>
+</section>

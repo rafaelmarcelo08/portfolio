@@ -1,101 +1,45 @@
-.skill-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: justify;
-  margin: 40px auto;
-  padding: 20px;
-  max-width: 1000px;
-  color: #ffffff;
-}
-
-.skill-container h2 {
-  font-size: 1.2em;
-  font-weight: bold;
-  color: #ffffff;
-  margin-bottom: 10px;
-}
-
-.skill-container h3 {
-  font-size: 1em;
-  font-weight: bold;
-  color: #ffffff;
-  margin-bottom: 10px;
-  text-align: center;
-}
-
-/* Separator com degradê e bordas arredondadas */
-.separator {
-  width: 100%; /* Ajusta o separador para ocupar toda a largura do container */
-  max-width: 1500px; /* Define um máximo para a largura do separador */
-  height: 4px;
-  background: linear-gradient(
-    to right,
-    #50fa7b,
-    transparent
-  ); /* Degradê à direita */
-  border-radius: 2px;
-  margin: 10px 0 20px;
-}
-
-/* Estilo da grade de habilidades */
 .skill-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Responsivo */
-  gap: 20px; /* Espaço entre os itens */
-  width: 100%; /* Ocupar toda a largura do container */
-  max-width: 1500px; /* Define um máximo para a largura */
-  margin-top: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 }
 
-mat-card {
+@media (min-width: 480px) {
+  .skill-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .skill-grid {
+    grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+    gap: 14px;
+  }
+}
+
+.skill-card {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  gap: 10px;
+  padding: 18px 10px;
   text-align: center;
-  background-color: transparent;
-  border: 2px solid #50fa7b;
-  border-radius: 5px;
-  padding: 15px;
-  color: #ffffff;
-  transition: transform 0.3s, box-shadow 0.3s;
-
-  /* Animação de hover */
-  &:hover {
-    transform: scale(1.05);
-    box-shadow: 0 4px 15px rgba(0, 255, 106, 0.5);
-  }
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
-mat-card h4 {
-  margin-top: 10px;
-  font-size: 0.8em;
-  color: #ffffff;
+.skill-card:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  box-shadow: 0 16px 30px rgba(80, 250, 123, 0.18);
+  border-color: var(--line);
 }
 
-mat-card img {
-  max-width: 30px;
-  max-height: 30px;
+.skill-card h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
-/* Responsividade usando breakpoints do Tailwind */
-/* lg (mínimo de 1024px) */
-@media (min-width: 1024px) {
-  .skill-container h2 {
-    font-size: 2.5em;
-  }
-
-  .skill-container h3 {
-    font-size: 1.5em;
-  }
-
-  mat-card h4 {
-    font-size: 1.1em;
-  }
-
-  mat-card img {
-    max-width: 45px;
-    max-height: 45px;
-  }
+.skill-card img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
 }

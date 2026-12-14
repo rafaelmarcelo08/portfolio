@@ -10,6 +10,7 @@ import { SkillModule } from '../skill/skill.module';
 import { ExperienceModule } from '../experience/experience.module';
 import { FooterModule } from 'src/app/components/footer/footer.module';
 import { ContactModule } from '../contact/contact.module';
+import { AgentModule } from '../agent/agent.module';
 
 @NgModule({
   declarations: [HomeComponent],
@@ -21,6 +22,7 @@ import { ContactModule } from '../contact/contact.module';
     AboutMeModule,
     SkillModule,
     ExperienceModule,
+    AgentModule,
     FooterModule,
     ContactModule,
   ],

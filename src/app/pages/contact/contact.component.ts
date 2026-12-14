@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { faPaperPlane } from '@fortawesome/free-solid-svg-icons';
 
 import { contacts } from 'src/app/shared/constants/contacts.constant';
 
@@ -8,9 +9,10 @@ import { contacts } from 'src/app/shared/constants/contacts.constant';
   styleUrls: ['./contact.component.scss'],
 })
 export class ContactComponent {
+  public faPaperPlane = faPaperPlane;
   public contacts = contacts;
 
-  openLink(link: string) {
+  public openLink(link: string): void {
     window.open(link, '_blank');
   }
 }

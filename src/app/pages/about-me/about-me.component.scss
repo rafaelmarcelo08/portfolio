@@ -1,150 +1,50 @@
-.about-me-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: justify;
-  margin: 40px auto;
+.about-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.story {
   padding: 20px;
-  max-width: 1000px;
-  color: #ffffff;
 }
 
-.about-me-container h2 {
-  font-size: 1.2em;
-  font-weight: bold;
-  color: #ffffff;
-  margin-bottom: 10px;
+@media (min-width: 768px) {
+  .story {
+    padding: 28px;
+  }
 }
 
-/* Separator com degradê e bordas arredondadas */
-.separator {
-  width: 100%; /* Ajusta o separador para ocupar toda a largura do container */
-  max-width: 1500px; /* Define um máximo para a largura do separador */
-  height: 4px;
-  background: linear-gradient(
-    to right,
-    #50fa7b,
-    transparent
-  ); /* Degradê à direita */
-  border-radius: 2px;
-  margin: 10px 0 20px;
+.story p {
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 14px;
 }
 
-.about-me-container p {
-  font-size: 0.95em;
-  line-height: 1.6;
-  margin: 10px 0;
+.story strong {
+  color: var(--line);
+  font-weight: 600;
 }
 
-.about-me-container strong {
-  color: #50fa7b; /* Cor verde para o destaque */
+.facts {
+  display: grid;
+  gap: 12px;
 }
 
-/* Estilização para o botão do diploma */
-.button-container {
-  margin-top: 20px;
-}
-
-.btn-diploma {
-  background-color: #50fa7b; /* Cor verde do tema */
-  color: #1e1e2f; /* Texto escuro para contraste */
-  border: none;
-  padding: 10px 20px;
-  font-size: 0.8em;
-  font-weight: bold;
-  text-transform: uppercase;
-  border-radius: 4px;
-  cursor: pointer;
+.fact {
   display: flex;
   align-items: center;
-  gap: 8px; /* Espaço entre o texto e o ícone */
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Sombra para destacar o botão */
-  transition: all 0.3s ease; /* Transição suave para hover */
+  gap: 12px;
+  padding: 16px 18px;
+  font-weight: 600;
 }
 
-.btn-diploma:hover {
-  transform: translateY(-5px);
-  background-color: #45a049; /* Verde mais escuro no hover */
-  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.5);
+.fact fa-icon {
+  color: var(--line);
+  font-size: 1.2rem;
 }
 
-.btn-diploma fa-icon {
-  font-size: 1em; /* Tamanho do ícone */
-}
-
-/* Responsividade usando breakpoints do Tailwind */
-
-/* sm (mínimo de 640px) */
-@media (min-width: 640px) {
-  .about-me-container {
-    margin: 40px auto;
-    padding: 20px;
-    max-width: 800px;
-  }
-
-  .about-me-container h2 {
-    font-size: 2em;
-  }
-
-  .about-me-container p {
-    font-size: 1.1em;
-  }
-
-  .btn-diploma {
-    font-size: 1em;
-  }
-
-  .btn-diploma fa-icon {
-    font-size: 1.2em; /* Tamanho do ícone */
-  }
-}
-
-/* md (mínimo de 768px) */
-@media (min-width: 768px) {
-  .about-me-container {
-    margin: 40px auto;
-    padding: 20px;
-    max-width: 900px;
-  }
-
-  .about-me-container h2 {
-    font-size: 2.2em;
-  }
-
-  .about-me-container p {
-    font-size: 1.15em;
-  }
-
-  .btn-diploma {
-    font-size: 1.1em;
-  }
-
-  .btn-diploma fa-icon {
-    font-size: 1.3em; /* Tamanho do ícone */
-  }
-}
-
-/* lg (mínimo de 1024px) */
-@media (min-width: 1024px) {
-  .about-me-container {
-    margin: 40px auto;
-    padding: 20px;
-    max-width: 1000px;
-  }
-
-  .about-me-container h2 {
-    font-size: 2.5em;
-  }
-
-  .about-me-container p {
-    font-size: 1.2em;
-  }
-
-  .btn-diploma {
-    font-size: 1.2em;
-  }
-
-  .btn-diploma fa-icon {
-    font-size: 1.5em; /* Tamanho do ícone */
+@media (min-width: 860px) {
+  .about-grid {
+    grid-template-columns: 1.6fr 0.9fr;
+    align-items: stretch;
   }
 }

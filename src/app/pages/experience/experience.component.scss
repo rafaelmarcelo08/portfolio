@@ -1,134 +1,96 @@
-.experience-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: justify;
-  margin: 40px auto;
-  padding: 20px;
-  width: auto;
-  color: #ffffff;
-}
-
-.experience-container h2 {
-  font-size: 1.2em;
-  font-weight: bold;
-  color: #ffffff;
-  margin-bottom: 10px;
-}
-
-.separator {
-  width: 100%;
-  max-width: 1000px;
-  height: 4px;
-  background: linear-gradient(to right, #50fa7b, transparent);
-  border-radius: 2px;
-  margin: 10px 0 20px;
-}
-
 .experience-content {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  width: 100%;
+  gap: 18px;
 }
 
 .sidebar {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  background-color: #2a2a3c;
-  border-radius: 10px;
-  padding: 10px;
-  width: 100%;
 }
 
 .sidebar-button {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: transparent;
-  border: 1px solid #ffffff;
-  padding: 10px;
-  border-radius: 8px;
-  color: #ffffff;
-  text-align: left;
+  background: rgba(42, 42, 60, 0.55);
+  border: 1px solid var(--line-dim);
+  padding: 12px;
+  border-radius: 14px;
+  color: white;
   cursor: pointer;
-  transition: background-color 0.3s, transform 0.2s;
+  transition: 0.25s ease;
 }
 
 .sidebar-button img {
   border-radius: 50%;
-  background-color: #ffffff;
-}
-
-.sidebar-button span {
-  font-size: 1em;
-  font-weight: bold;
+  background: white;
 }
 
 .sidebar-button:hover {
-  background-color: #3e3e5a;
-  transform: translateX(5px);
+  transform: translateX(6px);
 }
 
 .sidebar-button.active {
-  background-color: #50fa7b;
-  color: #000000;
-}
-
-.job-details-container {
-  flex: 1;
-  background-color: #2a2a3c;
-  border-radius: 10px;
-  padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  background: var(--line);
+  color: #102016;
+  border-color: var(--line);
 }
 
 .job-details {
-  background-color: #1e1e2f;
-  color: #ffffff;
+  padding: 16px;
 }
 
-.job-details .title h3,
-strong,
-p {
-  font-size: 0.9em;
-  font-weight: bold;
+.job-details h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+
+.job-details strong {
+  color: var(--line);
+}
+
+.meta {
+  color: var(--muted);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .activity {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 10px;
-  font-size: 0.8em;
-  line-height: 20px;
+  gap: 12px;
+  margin-top: 14px;
+  line-height: 1.55;
+  color: var(--muted);
 }
 
-.activity fa-icon {
-  color: #50fa7b;
+.activity fa-icon,
+.meta fa-icon {
+  color: var(--line);
+  margin-top: 3px;
 }
 
-/* Responsividade usando breakpoints do Tailwind */
-
-/* lg (mínimo de 1024px) */
-@media (min-width: 1024px) {
-  .experience-container h2 {
-    font-size: 2.5em;
+@media (min-width: 768px) {
+  .job-details {
+    padding: 24px;
   }
 
+  .job-details h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
   .experience-content {
     flex-direction: row;
-    max-width: 1000px;
   }
 
   .sidebar {
-    max-width: 200px;
-  }
-
-  .job-details .title h3,
-  strong,
-  p {
-    font-size: 1.1em;
+    width: 220px;
+    flex-shrink: 0;
   }
 }

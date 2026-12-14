@@ -1,24 +1,17 @@
-<div class="skill-container" data-aos="flip-up">
-  <h2>Habilidades</h2>
-  <div class="separator"></div>
-  <h3>
-    Tenho experiência prática no desenvolvimento de projetos utilizando essas
-    tecnologias!
-  </h3>
+<section class="section-shell">
+  <header class="section-head">
+    <span class="kicker">
+      <fa-icon [icon]="faLayerGroup"></fa-icon>
+      02 — Stack
+    </span>
+    <h2>Ferramentas no dia a dia</h2>
+    <p>Experiência prática nestas tecnologias, em produtos reais.</p>
+  </header>
 
   <div class="skill-grid">
-    <mat-card
-      [attr.data-aos]="skill.aosAnimation"
-      *ngFor="let skill of mySkills"
-    >
-      <img
-        mat-card-image
-        [src]="skill.icon"
-        width="45"
-        height="45"
-        [alt]="skill.alt"
-      />
+    <article class="skill-card glass" *ngFor="let skill of mySkills">
+      <img [src]="skill.icon" width="40" height="40" [alt]="skill.alt" />
       <h4>{{ skill.name }}</h4>
-    </mat-card>
+    </article>
   </div>
-</div>
+</section>
