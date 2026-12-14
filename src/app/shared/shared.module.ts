@@ -5,6 +5,8 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { MatButtonToggleModule } from '@angular/material/button-toggle';
 import { MatListModule } from '@angular/material/list';
 
+import { CountUpDirective } from './directives/count-up.directive';
+
 const sharedModules: Array<Type<any>> = [
   CommonModule,
   MatCardModule,
@@ -15,7 +17,7 @@ const sharedModules: Array<Type<any>> = [
 
 @NgModule({
   imports: [...sharedModules],
-  exports: [...sharedModules],
-  declarations: [],
+  exports: [...sharedModules, CountUpDirective],
+  declarations: [CountUpDirective],
 })
 export class SharedModule {}

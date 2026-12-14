@@ -70,6 +70,36 @@
   font-size: 0.95rem;
 }
 
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.stat {
+  padding: 12px 8px;
+  border: 1px solid var(--line-dim);
+  border-radius: 14px;
+  background: rgba(42, 42, 60, 0.45);
+}
+
+.stat strong {
+  display: block;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.45rem;
+  color: var(--line);
+  line-height: 1.1;
+}
+
+.stat span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
 .social-buttons {
   margin-top: 22px;
   display: flex;
@@ -189,6 +219,14 @@
 
   .lead {
     font-size: 1rem;
+  }
+
+  .stat strong {
+    font-size: 1.8rem;
+  }
+
+  .stat span {
+    font-size: 0.8rem;
   }
 
   .social-buttons,
