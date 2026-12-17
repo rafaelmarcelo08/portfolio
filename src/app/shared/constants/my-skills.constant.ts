@@ -24,6 +24,18 @@ export const MY_SKILLS = [
     aosAnimation: 'zoom-out-down',
   },
   {
+    name: 'React',
+    icon: 'assets/icons/reactjs-icon.svg',
+    alt: 'Logo do React',
+    aosAnimation: 'zoom-out-up',
+  },
+  {
+    name: 'React Native',
+    icon: 'assets/icons/reactjs-icon.svg',
+    alt: 'Logo do React Native',
+    aosAnimation: 'zoom-out-down',
+  },
+  {
     name: 'Nodejs',
     icon: 'assets/icons/nodejs-icon.svg',
     alt: 'Logo do Nodejs',
@@ -34,6 +46,12 @@ export const MY_SKILLS = [
     icon: 'assets/icons/docker-icon.svg',
     alt: 'Logo do Docker',
     aosAnimation: 'zoom-out-down',
+  },
+  {
+    name: 'Cursor',
+    icon: 'assets/icons/cursor-icon.svg',
+    alt: 'Logo do Cursor',
+    aosAnimation: 'zoom-out-up',
   },
   {
     name: 'Git',
@@ -76,6 +94,12 @@ export const MY_SKILLS = [
     icon: 'assets/icons/postgresql.icon.svg',
     alt: 'Logo do PostgreSQL',
     aosAnimation: 'zoom-out-down',
+  },
+  {
+    name: 'TypeORM',
+    icon: 'assets/icons/typeorm-icon.svg',
+    alt: 'Logo do TypeORM',
+    aosAnimation: 'zoom-out-up',
   },
   {
     name: 'MySQL',

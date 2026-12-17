@@ -5,6 +5,10 @@
       03 — Carreira
     </span>
     <h2>Onde o código foi para produção</h2>
+    <p>
+      Empresas em que o código saiu do repositório e entrou em uso. Abra os
+      detalhes de cada uma para ver stack e o que foi feito.
+    </p>
   </header>
 
   <div class="experience-content">
@@ -38,6 +42,58 @@
         <fa-icon [icon]="faCodeCommit"></fa-icon>
         <p>{{ description }}</p>
       </div>
+      <button
+        class="details-btn"
+        type="button"
+        (click)="openDetails(selectedJob)"
+      >
+        <fa-icon [icon]="faUpRightFromSquare"></fa-icon>
+        Ver detalhes
+      </button>
     </article>
   </div>
 </section>
+
+<div
+  class="dialog-backdrop"
+  *ngIf="dialogJob"
+  (click)="closeDetails()"
+  role="presentation"
+>
+  <div
+    class="dialog glass"
+    role="dialog"
+    aria-modal="true"
+    [attr.aria-labelledby]="'job-dialog-title'"
+    (click)="$event.stopPropagation()"
+  >
+    <header class="dialog-head">
+      <div>
+        <p class="dialog-kicker">{{ dialogJob.company }}</p>
+        <h3 id="job-dialog-title">{{ dialogJob.position }}</h3>
+      </div>
+      <button
+        class="close-btn"
+        type="button"
+        (click)="closeDetails()"
+        aria-label="Fechar detalhes"
+      >
+        <fa-icon [icon]="faTimes"></fa-icon>
+      </button>
+    </header>
+
+    <p class="meta">
+      {{ dialogJob.type }} · {{ dialogJob.startDate }} →
+      {{ dialogJob.endDate }} · {{ dialogJob.duration }}
+    </p>
+
+    <div class="stack" *ngIf="dialogJob.stack.length">
+      <span class="chip" *ngFor="let tech of dialogJob.stack">{{ tech }}</span>
+    </div>
+
+    <div class="activity" *ngFor="let item of dialogJob.details">
+      <fa-icon [icon]="faCodeCommit"></fa-icon>
+      <p>{{ item }}</p>
+    </div>
+  </div>
+</div>

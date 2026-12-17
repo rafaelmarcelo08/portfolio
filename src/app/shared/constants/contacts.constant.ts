@@ -1,5 +1,4 @@
 import {
-  faDiscord,
   faGithub,
   faInstagram,
   faLinkedin,
@@ -26,10 +25,5 @@ export const contacts = [
     name: 'GitHub',
     icon: faGithub,
     link: 'https://github.com/rafaelmarcelo08',
-  },
-  {
-    name: 'Discord',
-    icon: faDiscord,
-    link: 'https://discordapp.com/users/seuid',
   },
 ];
